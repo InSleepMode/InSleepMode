@@ -3,6 +3,7 @@
 - 3rd-year Programming And Information Technologies student at SPbU
 - Building backend services in Go
 - English C1
+- VK Education
 
 #### Stack
 - **Language:** Go (goroutines, channels, `context`, Worker Pool, `html/template`)
