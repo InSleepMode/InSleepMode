@@ -1,8 +1,8 @@
 ### My name is Vladislav: Golang Backend Developer
 
-3rd-year Programming And Information Technologies student at SPbU
-Building backend services in Go
-English C1
+- 3rd-year Programming And Information Technologies student at SPbU
+- Building backend services in Go
+- English C1
 
 #### Stack
 - **Language:** Go (goroutines, channels, `context`, Worker Pool, `html/template`)
